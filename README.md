@@ -33,14 +33,14 @@ StockReorder_Aseel/
 │   └── ReorderTestData_Aseel_TestData.json   # Test data binding
 ├── Data/
 │   ├── Stock.xlsx                      # Input: 15 products
-│   ├── ReorderTestData_Aseel.xlsx      # Test rows with expected output
+│   ├── ReorderTestData.xlsx      # Test rows with expected output
 │   └── Output/
 │       └── ReorderList.xlsx            # Output: 8 low products
 └── README.md
 ```
 
 ## Testing
-`TestData_Workflow.xaml` runs the reorder rule against `Data/ReorderTestData_Aseel.xlsx` (6 rows) and verifies Cost and Status:
+`TestData_Workflow.xaml` runs the reorder rule against `Data/ReorderTestData_Aseel.xlsx` (6 rows) and verifies Order Qty, Cost and Status:
 - Sample from the brief (P-01): 32, 8,000, Ordered
 - Exactly at the reorder level
 - Cost exactly 10,000 → Ordered
