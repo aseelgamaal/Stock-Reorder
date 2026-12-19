@@ -1,0 +1,6 @@
+{
+  "Name": "StockReorder_Aseel",
+  "ProjectType": "Process",
+  "Description": "Week 5 Task",
+  "MainFile": "Main.xaml"
+}
